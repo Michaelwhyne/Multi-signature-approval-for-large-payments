@@ -405,7 +405,6 @@
         (ok true)
     )
 )
-
 ;; Remove signer from wallet
 (define-public (remove-signer (wallet-id uint) (signer-to-remove principal))
     (let
