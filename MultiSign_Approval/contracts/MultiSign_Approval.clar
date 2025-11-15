@@ -48,7 +48,6 @@
         added-at: uint
     }
 )
-
 ;; Signer list for iteration
 (define-map wallet-signer-list
     {wallet-id: uint, index: uint}
