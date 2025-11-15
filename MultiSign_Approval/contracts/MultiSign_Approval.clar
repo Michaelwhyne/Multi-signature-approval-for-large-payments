@@ -121,7 +121,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new multi-sig wallet
 (define-public (create-wallet 
     (name (string-ascii 50))
