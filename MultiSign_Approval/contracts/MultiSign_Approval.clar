@@ -203,7 +203,6 @@
         (ok true)
     )
 )
-
 ;; Propose a payment (requires expiration timestamp)
 (define-public (propose-payment
     (wallet-id uint)
