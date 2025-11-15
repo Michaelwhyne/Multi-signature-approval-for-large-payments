@@ -355,7 +355,6 @@
         (ok true)
     )
 )
-
 ;; Cancel expired payment
 (define-public (cancel-expired-payment (payment-id uint) (current-timestamp uint))
     (let
