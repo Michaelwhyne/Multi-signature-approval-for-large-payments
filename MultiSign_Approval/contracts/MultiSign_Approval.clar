@@ -449,7 +449,6 @@
         (ok true)
     )
 )
-
 ;; Withdraw funds from wallet (emergency - requires execution like payment)
 (define-public (emergency-withdraw (wallet-id uint) (amount uint) (recipient principal))
     (let
