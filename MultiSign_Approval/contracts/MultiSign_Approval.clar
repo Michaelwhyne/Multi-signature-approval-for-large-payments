@@ -243,7 +243,6 @@
         (ok payment-id)
     )
 )
-
 ;; Approve a payment
 (define-public (approve-payment (payment-id uint) (current-timestamp uint))
     (let
