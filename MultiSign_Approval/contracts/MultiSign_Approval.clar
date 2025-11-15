@@ -324,7 +324,6 @@
         (ok true)
     )
 )
-
 ;; Execute approved payment
 (define-public (execute-payment (payment-id uint) (current-timestamp uint))
     (let
