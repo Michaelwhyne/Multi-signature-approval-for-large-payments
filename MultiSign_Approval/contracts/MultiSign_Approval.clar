@@ -284,7 +284,6 @@
         (ok true)
     )
 )
-
 ;; Reject a payment
 (define-public (reject-payment (payment-id uint) (current-timestamp uint))
     (let
