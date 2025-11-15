@@ -40,7 +40,6 @@
         is-active: bool
     }
 )
-
 ;; Wallet signers
 (define-map wallet-signers
     {wallet-id: uint, signer: principal}
